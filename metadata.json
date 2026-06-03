@@ -1,0 +1,6 @@
+{
+  "name": "Notesland",
+  "description": "Modern Liquid Glass inspired note application with local Biometric local lock, voice transcripts, video attachments, local Room persistence, and Cloud sync capability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
